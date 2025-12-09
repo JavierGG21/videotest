@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insertar Videos en HTML</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #444;
+            margin-top: 40px;
+        }
+
+        /* Contenedores para centrar y dar estilo */
+        .video-container {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        video, iframe {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Insertar Videos en una Página Web</h1>
+    <div class="video-container">
+        <h2>Video desde archivo local</h2>
+        <video src="macros.mp4" controls poster="imagenes/macros.jpg"></video>
+    </div>
+
+   <div class="video-container">
+    <h2>Video desde YouTube</h2>
+    <iframe 
+        width="560" 
+        height="315" 
+        src="https://www.youtube.com/embed/hhobQ5oNJos" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+    </iframe>
+</div>
+
+<div class="video-container">
+    <h2>Video desde Google Drive</h2>
+    <iframe 
+        src="https://drive.google.com/file/d/1MyFmnMwWv2Z6wx_AzNtxXO3aJTbxdo_9/preview" 
+        width="640" 
+        height="480" 
+        allow="autoplay">
+    </iframe>
+    </div>
+
+</body>
+</html>
